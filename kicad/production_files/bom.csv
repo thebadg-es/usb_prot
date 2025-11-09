@@ -1,0 +1,5 @@
+Reference,Value,Datasheet,Footprint,Qty,DNP,JLCPCB Part #
+D1,LED,~,LED_SMD:LED_0805_2012Metric,1,,C2296
+J1,USB_A,~,Connector_USB:USB_A_Molex_48037-2200_Horizontal,1,,C46394
+J2,USB_A,~,lib:SAMTEC_USB-A-S-X-X-SM2,1,,C39419
+R1,4k7,~,Resistor_SMD:R_0805_2012Metric,1,,C17673
